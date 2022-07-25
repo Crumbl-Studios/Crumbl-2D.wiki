@@ -8,7 +8,7 @@
 
     Welcome to the Crumbl Engine, an open-source game engine designed to be easy to pick up at any skill level.
 Currently, it is engineered toward 2d games, however, we will be working on a 3d section as well.
-Possible FAQs
+## Possible FAQs
 1. What kind of experience do I need to use this?
     Any. We are gearing it so you can easily get into game development. If you have knowledge of Python, you are more than qualified. If not, the following chapters will assist you
 2. Clearly, this is open source. How do I become a contributor?
