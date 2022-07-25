@@ -1,6 +1,7 @@
 # Welcome to the CrumblEngine wiki!
 
-**## This wiki is unfinished**
+**This wiki is unfinished**
+
 We only have a basic outline based on the project's goals. More stuff will be written in future
 
 This is a duplicate of the wiki in the editor.
