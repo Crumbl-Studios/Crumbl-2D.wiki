@@ -6,13 +6,13 @@
 
 
 
-    Welcome to the Crumbl Engine, an open-source game engine designed to be easy to pick up at any skill level.
-Currently, it is engineered toward 2d games, however, we will be working on a 3d section as well.
+    Welcome to the Crumbl2D, an open-source game engine designed to be easy to pick up at any skill level.
+As the name suggests, it is engineered for 2d games, however, we will be working on a 3d section as well.
 ## Possible FAQs
 1. What kind of experience do I need to use this?
-    Any. We are gearing it so you can easily get into game development. If you have knowledge of Python, you are more than qualified. If not, the following chapters will assist you
+    Any. We are gearing it so you can quickly get into game development. If you have knowledge of Python, you are more than qualified. If not, the following chapters will assist you
 2. Clearly, this is open source. How do I become a contributor?
-    Unfortunately, we have not figured that one out yet. As it stands, committing to the Github repo is enough
+    Unfortunately, we have not figured that one out yet. As it stands, committing to the GitHub repo is enough
 3. What platforms are you planning to make it compile for or already are?
     Most platforms, as long as they support SDL. Currently, our "definitely working on" list comprises the following:
        * Windows
@@ -27,4 +27,4 @@ Currently, it is engineered toward 2d games, however, we will be working on a 3d
     This list is growing, and we have even more ideas in mind
 4. What is this built on?
     The engine is built on SDL, using C++, with parts from dear IMGUI
-    The editor UI was built using Tkinter, using Python, and parts using the engine itself
+    The editor UI was built using Tkinter, using Python, and components using the engine itself
